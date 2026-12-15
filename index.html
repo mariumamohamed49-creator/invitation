@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>دعوة خطوبة مصطفى وروان</title>
+<meta name="claude:search" content="Arabic engagement invitation page for a couple. A navy envelope cover with wax seal, photo gallery carousel, event date with live countdown and calendar, venue map section and an RSVP button. Paper-textured cream background with blue floral decoration, like a digital wedding invitation card.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="fl" viewBox="0 0 120 120">
+      <g fill="#7f95c8"><circle cx="60" cy="30" r="22"/><circle cx="90" cy="60" r="22"/><circle cx="60" cy="90" r="22"/><circle cx="30" cy="60" r="22"/></g>
+      <g fill="#4f6bb0"><circle cx="60" cy="40" r="14"/><circle cx="80" cy="60" r="14"/><circle cx="60" cy="80" r="14"/><circle cx="40" cy="60" r="14"/></g>
+      <circle cx="60" cy="60" r="12" fill="#1f3a80"/><circle cx="60" cy="60" r="4" fill="#e9d9a6"/>
+    </symbol>
+    <symbol id="lf" viewBox="0 0 120 120"><path d="M10 110 C20 50 60 20 110 10 C100 60 70 100 10 110Z" fill="#1f3a62" opacity=".85"/></symbol>
+    <symbol id="ps" viewBox="0 0 100 100"><circle cx="50" cy="38" r="18" fill="#fff"/><path d="M10 100 C10 66 30 58 50 58 C70 58 90 66 90 100Z" fill="#fff"/></symbol>
+  </defs>
+</svg>
+
+<main class="page">
+
+  <!-- 1. cover -->
+  <section class="cover">
+    <div class="ghost"></div>
+    <div class="tag" id="occasion">حفل خطوبة</div>
+    <div class="env">
+      <div class="photo p2"><div class="ph" data-photo="0"><svg><use href="#ps"/></svg></div></div>
+      <div class="photo p1"><div class="ph" data-photo="1"><svg><use href="#ps"/></svg></div></div>
+      <div class="body"></div>
+      <div class="seal">♥</div>
+      <svg class="flower" style="right:-46px;top:30px" viewBox="0 0 120 120"><use href="#lf"/><use href="#fl" x="14" y="14" width="90" height="90"/></svg>
+      <svg class="flower" style="left:-50px;top:150px;transform:scaleX(-1)" viewBox="0 0 120 120"><use href="#lf"/><use href="#fl" x="14" y="14" width="90" height="90"/></svg>
+    </div>
+    <div class="names"><span class="n1"></span><span class="n2"></span></div>
+  </section>
+
+  <!-- 2. announcement + gallery -->
+  <section>
+    <svg class="flower" style="left:-34px;top:70px" viewBox="0 0 120 120"><use href="#lf"/><use href="#fl" x="14" y="14" width="90" height="90"/></svg>
+    <svg class="flower" style="right:-34px;top:70px;transform:scaleX(-1)" viewBox="0 0 120 120"><use href="#lf"/><use href="#fl" x="14" y="14" width="90" height="90"/></svg>
+    <div class="card" style="margin:0 34px">
+      <h2>معلومات الحفل</h2>
+      <p>بكل الحب والسرور نعلن<br>عن خطوبتنا</p>
+      <div class="names"><div class="n1"></div><div class="rule"></div><div>&amp;</div><div class="rule"></div><div class="n2"></div></div>
+    </div>
+    <h2 class="gal-title">معرض الصور</h2>
+    <div class="gallery" id="gallery" aria-label="معرض الصور"></div>
+    <div class="dots" id="dots"></div>
+  </section>
+
+  <!-- 3. reception details -->
+  <section>
+    <svg class="flower" style="left:-40px;bottom:10px;width:150px;height:150px" viewBox="0 0 120 120"><use href="#lf"/><use href="#fl" x="14" y="14" width="90" height="90"/></svg>
+    <svg class="flower" style="right:-40px;bottom:0;width:150px;height:150px;transform:scaleX(-1)" viewBox="0 0 120 120"><use href="#lf"/><use href="#fl" x="14" y="14" width="90" height="90"/></svg>
+    <div class="card" style="margin:0 10px;padding-bottom:34px">
+      <h2>معلومات الاستقبال</h2>
+      <p style="font-weight:600">سيتم الاستقبال في:</p>
+      <div class="when">
+        <div><span class="num" id="dd">07</span></div>
+        <div class="sep"></div>
+        <div><small id="wd">الخميس</small><small id="tm">5:00 PM</small></div>
+        <div class="sep"></div>
+        <div><small id="mo">يناير</small><span class="num" style="font-size:26px" id="yy">2027</span></div>
+      </div>
+      <p class="cd-label">العد التنازلي</p>
+      <div class="cd" id="cd" aria-live="off">—</div>
+      <div class="cal">
+        <div class="mo" id="calTitle"></div>
+        <div class="grid" id="calGrid"></div>
+      </div>
+      <a class="link" id="gcal" target="_blank" rel="noopener">أضف إلى التقويم</a>
+    </div>
+    <div style="margin-top:20px;position:relative;z-index:1"><button class="btn" onclick="document.getElementById('rsvp').scrollIntoView({behavior:'smooth'})">تأكيد الحضور</button></div>
+  </section>
+
+  <!-- 4. location -->
+  <section id="rsvp" style="padding-bottom:60px">
+    <h2>مكان الاستقبال</h2>
+    <div style="font-size:12px;opacity:.8"><span id="venue"></span></div>
+    <div class="map" role="img" aria-label="خريطة مكان الاستقبال">
+      <div class="river"></div><div class="pin"></div>
+      <div class="mapcard"><b id="venue2"></b><br><a id="maplink" target="_blank" rel="noopener">فتح في الخرائط</a></div>
+    </div>
+    <p class="addr" id="addr"></p>
+    <p class="thanks">يسعدنا حضوركم ومشاركتنا فرحتنا</p>
+    <button class="btn" id="rsvpBtn">تأكيد الحضور</button>
+    <div class="msg" id="msg" role="status"></div>
+  </section>
+</main>
+<button class="mus" id="mus" hidden aria-label="تشغيل أو إيقاف الموسيقى">🔈</button>
+
+<script src="script.js"></script>
+</body>
+</html>
